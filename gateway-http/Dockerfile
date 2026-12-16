@@ -1,4 +1,4 @@
-FROM node:18-slim as build
+FROM node:20-slim as build
 
 RUN groupadd -r user && useradd -r -g user user
 

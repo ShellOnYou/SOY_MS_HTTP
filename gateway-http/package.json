@@ -7,9 +7,6 @@
   "author": "...",
   "scripts": {
     "start": "node index.js",
-    "start-watch": "nodemon index.js",
-    "lint": "eslint index.js server.js controller --ext .js ",
-    "lint-fix": "eslint index.js server.js controller --ext .js --fix",
     "test": "NODE_ENV=test APP_ENV=test jest",
     "test-watch": "NODE_ENV=testjest --watch",
     "ejs-lint": "./node_modules/.bin/ejslint view"
@@ -17,7 +14,7 @@
   "dependencies": {
     "archiver": "^5.3.0",
     "async": "^3.2.3",
-    "axios": "^0.21.4",
+    "axios": "^0.36.0",
     "body-parser": "^1.19.0",
     "child_process": "~1.0.2",
     "connect-pg-simple": "^6.1.0",
@@ -30,7 +27,7 @@
     "express-fileupload": "^1.2.1",
     "express-http-proxy": "^1.6.3",
     "express-session": "^1.17.0",
-    "form-data": "^2.5.1",
+    "form-data": "^2.5.7",
     "formidable": "~1.2.1",
     "fs": "0.0.1-security",
     "http": "0.0.0",
@@ -38,10 +35,9 @@
     "i18n": "^0.14.2",
     "i18n-2": "^0.7.3",
     "lodash.isempty": "^4.4.0",
-    "nodemailer": "^6.7.3",
-    "pg": " 8.11.3",
+    "nodemailer": "^10.1.4",
+    "pg": "8.11.3",
     "python-shell": "~0.5.0",
-    "request": "^2.88.2",
     "rimraf": "^2.7.1",
     "sha1": "~1.1.1",
     "socket.io": "^4.5.0",
@@ -50,14 +46,13 @@
     "swagger-ui-express": "^4.3.0"
   },
   "engines": {
-    "node": "10.15.3"
+    "node": ">=20"
+  },
+  "overrides": {
+    "cross-spawn": "7.1.2"
   },
   "devDependencies": {
-    "eslint": "^6.7.2",
-    "eslint-auto-fix": "^1.0.3",
-    "eslint-config-jquery": "^2.0.0",
     "jest": "^28.0.2",
-    "nodemon": "^2.0.15",
     "supertest": "^4.0.2"
   }
 }
